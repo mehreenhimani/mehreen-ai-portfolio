@@ -2,13 +2,13 @@
 
 Cinematic, dark-premium portfolio for **Mehreen Himani**, Senior AI Product Manager, Stuttgart.
 Higgsfield-style hero (aurora gradients, film grain, huge serif type, marquee), animated
-glow product cards, scroll reveals, metrics strip, Capgemini impact, skills and contact.
+glow product cards, scroll reveals, metrics strip, regulated enterprise AI impact, skills and contact.
 
 ## Live products showcased
 
 | Product | Live |
 |---|---|
-| QA Sales Radar (Capgemini, end-to-end PM) | https://radarsales.netlify.app |
+| QA Sales Radar (current employer, end-to-end PM) | https://radarsales.netlify.app |
 | PRDForge AI (0-to-1 B2B SaaS, public beta) | https://prdforge-ai-gamma.vercel.app |
 | EvalForge AI (LLM evaluation, public beta) | https://evalforge-ai-xi.vercel.app |
 | ShopNest RAG AI (public beta) | https://shopnest-rag-ai.vercel.app |
