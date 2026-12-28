@@ -9,6 +9,7 @@ const MARQUEE = [
   "LLM-as-judge",
   "RAG grounding",
   "MCP tool-calling",
+  "Voice browser agent",
   "Guardrails",
   "Human-in-the-loop",
   "Model routing",
@@ -105,14 +106,14 @@ export default function Page() {
           </p>
           <div className="hero-cta hero-anim" style={{ animationDelay: "400ms" }}>
             <a className="btn btn-primary btn-lg" href="#products">
-              Explore 14 AI products
+              Explore 15 AI products
             </a>
             <a className="btn btn-ghost btn-lg" href="#enterprise-impact">
               Enterprise impact
             </a>
           </div>
           <div className="hero-chips hero-anim" style={{ animationDelay: "500ms" }}>
-            {["Agent harness", "Eval gates", "RAG grounding", "MCP tools", "Human approval"].map((c) => (
+            {["Agent harness", "Eval gates", "RAG grounding", "MCP tools", "Voice browser agent", "Human approval"].map((c) => (
               <span key={c}>{c}</span>
             ))}
           </div>
@@ -150,7 +151,7 @@ export default function Page() {
       <section className="section journey">
         <Reveal>
           <p className="eyebrow">One product universe</p>
-          <h2>Define. Prove. Answer. Act. Sell. Migrate. Practise.</h2>
+          <h2>Define. Prove. Answer. Act. Sell. Migrate. Research. Practise.</h2>
           <p className="section-sub">
             Every product covers one stage of the AI product journey — built end to end, deployed
             live, and labelled honestly: public betas are pre-revenue, test payments are test mode.
@@ -188,7 +189,7 @@ export default function Page() {
 
       {/* ---------- CATEGORIES ---------- */}
       <section className="section categories">
-        <Reveal><p className="eyebrow">Browse by capability</p><h2>Fourteen products. Four obsessions.</h2></Reveal>
+        <Reveal><p className="eyebrow">Browse by capability</p><h2>Fifteen products. Four obsessions.</h2></Reveal>
         <div className="category-grid">
           {CATEGORIES.map((c,i)=>(<Reveal key={c.id} delay={i*80} className="category"><span>{c.icon}</span><h3>{c.name}</h3><p>{c.text}</p></Reveal>))}
         </div>
@@ -202,7 +203,7 @@ export default function Page() {
           <p className="section-sub">Earlier live demos and GitHub projects from my CV — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Pilot/simulation results are labelled as such.</p>
         </Reveal>
         <div className="cards archive-cards">
-          {ARCHIVE_PRODUCTS.map((p,i)=>(<ProductCard key={p.id} p={p} index={i+7} />))}
+          {ARCHIVE_PRODUCTS.map((p,i)=>(<ProductCard key={p.id} p={p} index={i+8} />))}
         </div>
       </section>
 
