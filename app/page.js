@@ -1,4 +1,4 @@
-import { PROFILE, METRICS, PRODUCTS, ARCHIVE_PRODUCTS, CATEGORIES, CAPGEMINI_BULLETS, SKILLS, JOURNEY } from "../lib/products.js";
+import { PROFILE, METRICS, PRODUCTS, ARCHIVE_PRODUCTS, CATEGORIES, EMPLOYER_IMPACT_BULLETS, SKILLS, JOURNEY } from "../lib/products.js";
 import { Reveal, GlowCard } from "../components/fx.js";
 
 const MARQUEE = [
@@ -71,7 +71,7 @@ export default function Page() {
         <nav>
           <a href="#products">Latest</a>
           <a href="#fintech-archive">Fintech archive</a>
-          <a href="#capgemini">Capgemini</a>
+          <a href="#enterprise-impact">Enterprise impact</a>
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -107,8 +107,8 @@ export default function Page() {
             <a className="btn btn-primary btn-lg" href="#products">
               Explore 14 AI products
             </a>
-            <a className="btn btn-ghost btn-lg" href="#capgemini">
-              Capgemini impact
+            <a className="btn btn-ghost btn-lg" href="#enterprise-impact">
+              Enterprise impact
             </a>
           </div>
           <div className="hero-chips hero-anim" style={{ animationDelay: "500ms" }}>
@@ -206,14 +206,14 @@ export default function Page() {
         </div>
       </section>
 
-      {/* ---------- CAPGEMINI ---------- */}
-      <section className="section capgemini" id="capgemini">
+      {/* ---------- ENTERPRISE IMPACT ---------- */}
+      <section className="section enterprise-impact" id="enterprise-impact">
         <Reveal>
-          <p className="eyebrow">Capgemini · Stuttgart · Apr 2023 – Present</p>
+          <p className="eyebrow">Current employer · Regulated enterprise AI · Stuttgart · Apr 2023 – Present</p>
           <h2>Regulated industries. Production agents. Measured impact.</h2>
         </Reveal>
         <div className="bullets">
-          {CAPGEMINI_BULLETS.map((b, i) => (
+          {EMPLOYER_IMPACT_BULLETS.map((b, i) => (
             <Reveal key={b.title} delay={(i % 2) * 90} className="bullet">
               <span className="bullet-num">{String(i + 1).padStart(2, "0")}</span>
               <div>
@@ -225,7 +225,7 @@ export default function Page() {
         </div>
         <Reveal className="history">
           <p>
-            <strong>Before Capgemini:</strong> Standard Chartered Bank (credit-risk governance,
+            <strong>Earlier experience:</strong> Standard Chartered Bank (credit-risk governance,
             Basel III stress-testing, forecast cycle 5 days → 8 hours) · UBS · Credit Suisse ·
             Wipro. Credit risk, AML/KYC, payments/fraud, post-trade settlement — Basel III/IV,
             ECB, EU AI Act, DORA, GDPR.
