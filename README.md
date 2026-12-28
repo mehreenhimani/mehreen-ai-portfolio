@@ -1,0 +1,45 @@
+# Mehreen Himani — AI Product Manager Portfolio
+
+Cinematic, dark-premium portfolio for **Mehreen Himani**, Senior AI Product Manager, Stuttgart.
+Higgsfield-style hero (aurora gradients, film grain, huge serif type, marquee), animated
+glow product cards, scroll reveals, metrics strip, Capgemini impact, skills and contact.
+
+## Live products showcased
+
+| Product | Live |
+|---|---|
+| QA Sales Radar (Capgemini, end-to-end PM) | https://radarsales.netlify.app |
+| PRDForge AI (0-to-1 B2B SaaS, public beta) | https://prdforge-ai-gamma.vercel.app |
+| EvalForge AI (LLM evaluation, public beta) | https://evalforge-ai-xi.vercel.app |
+| ShopNest RAG AI (public beta) | https://shopnest-rag-ai.vercel.app |
+| ToolForge MCP Agent (public beta) | https://toolforge-mcp-agent.vercel.app |
+| S/4HANA Migration Test Copilot (public beta) | https://s4hana-migration-test-copilot.vercel.app |
+| AI Interview Coach (public beta) | https://ai-interview-coach-sooty-omega.vercel.app |
+
+GitHub: https://github.com/mehreenhimani
+
+## Honesty rules baked into the copy
+
+- No invented users, revenue or paying customers; public betas labelled pre-revenue.
+- Stripe checkouts described as verified in **test mode** only.
+- Percentage impacts labelled **estimated**; mock components labelled mock.
+- QA Sales Radar: live link only, no login credentials anywhere.
+
+## Run locally
+
+```bash
+npm install
+npm run dev    # http://localhost:3000
+npm test       # data/honesty tests
+npm run build  # production build
+```
+
+## Stack
+
+Next.js 15 (App Router) · React 19 · hand-written CSS (aurora orbs, grain, marquee,
+pointer-glow cards, IntersectionObserver reveals, reduced-motion support). No API keys,
+no backend, no tracking. Content lives in `lib/products.js` — edit there to update copy.
+
+## Deploy (when approved)
+
+GitHub repo → Vercel Hobby import → deploy. No environment variables needed.
