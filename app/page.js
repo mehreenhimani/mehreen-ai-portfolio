@@ -1,4 +1,4 @@
-import { PROFILE, METRICS, PRODUCTS, CAPGEMINI_BULLETS, SKILLS, JOURNEY } from "../lib/products.js";
+import { PROFILE, METRICS, PRODUCTS, ARCHIVE_PRODUCTS, CATEGORIES, CAPGEMINI_BULLETS, SKILLS, JOURNEY } from "../lib/products.js";
 import { Reveal, GlowCard } from "../components/fx.js";
 
 const MARQUEE = [
@@ -44,9 +44,7 @@ function ProductCard({ p, index }) {
           ))}
         </div>
         <div className="card-links">
-          <a className="btn btn-primary" href={p.live} target="_blank" rel="noreferrer">
-            Open live product ↗
-          </a>
+          {p.live ? (<a className="btn btn-primary" href={p.live} target="_blank" rel="noreferrer">Open live product ↗</a>) : null}
           {p.github ? (
             <a className="btn btn-ghost" href={p.github} target="_blank" rel="noreferrer">
               GitHub
@@ -67,11 +65,12 @@ export default function Page() {
           <img src="/mehreen.jpg" alt="Mehreen Himani" width="34" height="34" />
           <span>
             Mehreen Himani
-            <small>Senior AI Product Manager</small>
+            <small>{PROFILE.role}</small>
           </span>
         </a>
         <nav>
-          <a href="#products">Products</a>
+          <a href="#products">Latest</a>
+          <a href="#fintech-archive">Fintech archive</a>
           <a href="#capgemini">Capgemini</a>
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
@@ -91,7 +90,7 @@ export default function Page() {
         </div>
         <div className="hero-inner">
           <p className="eyebrow hero-anim" style={{ animationDelay: "0ms" }}>
-            <span className="live-dot" /> Stuttgart, Germany · English C1 · Permanent residence
+            <span className="live-dot" /> Stuttgart, Germany · English C1 · German B1 · Permanent residence, Germany
           </p>
           <h1 className="hero-anim" style={{ animationDelay: "90ms" }}>
             I build AI products
@@ -106,7 +105,7 @@ export default function Page() {
           </p>
           <div className="hero-cta hero-anim" style={{ animationDelay: "400ms" }}>
             <a className="btn btn-primary btn-lg" href="#products">
-              Explore 7 live products
+              Explore 14 AI products
             </a>
             <a className="btn btn-ghost btn-lg" href="#capgemini">
               Capgemini impact
@@ -117,6 +116,9 @@ export default function Page() {
               <span key={c}>{c}</span>
             ))}
           </div>
+          <p className="hero-contact hero-anim" style={{ animationDelay: "580ms" }}>
+            <a href={`tel:${PROFILE.mobile}`}>{PROFILE.mobile}</a> · <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a> · <a href={PROFILE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          </p>
         </div>
         <div className="scroll-hint" aria-hidden="true">
           <span />
@@ -180,6 +182,27 @@ export default function Page() {
           {PRODUCTS.map((p, i) => (
             <ProductCard key={p.id} p={p} index={i} />
           ))}
+        </div>
+      </section>
+
+
+      {/* ---------- CATEGORIES ---------- */}
+      <section className="section categories">
+        <Reveal><p className="eyebrow">Browse by capability</p><h2>Fourteen products. Four obsessions.</h2></Reveal>
+        <div className="category-grid">
+          {CATEGORIES.map((c,i)=>(<Reveal key={c.id} delay={i*80} className="category"><span>{c.icon}</span><h3>{c.name}</h3><p>{c.text}</p></Reveal>))}
+        </div>
+      </section>
+
+      {/* ---------- FINTECH ARCHIVE ---------- */}
+      <section className="section" id="fintech-archive">
+        <Reveal>
+          <p className="eyebrow">Regulated fintech archive · Feb–Jun 2026</p>
+          <h2>Banking agents, built for regulators.</h2>
+          <p className="section-sub">Earlier live demos and GitHub projects from my CV — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Pilot/simulation results are labelled as such.</p>
+        </Reveal>
+        <div className="cards archive-cards">
+          {ARCHIVE_PRODUCTS.map((p,i)=>(<ProductCard key={p.id} p={p} index={i+7} />))}
         </div>
       </section>
 
@@ -251,16 +274,15 @@ export default function Page() {
             <span className="grad">0-to-1 AI product.</span>
           </h2>
           <p>
-            Senior AI Product Manager · Stuttgart, Germany · Hybrid near Stuttgart or remote ·
-            English-speaking teams.
+            {PROFILE.role} · Stuttgart, Germany · Hybrid near Stuttgart or remote · English-speaking teams · English C1 · German B1 · Permanent residence, Germany
           </p>
           <div className="hero-cta">
             <a className="btn btn-primary btn-lg" href={PROFILE.github} target="_blank" rel="noreferrer">
               GitHub — mehreenhimani ↗
             </a>
-            <a className="btn btn-ghost btn-lg" href="#products">
-              Revisit the products
-            </a>
+            <a className="btn btn-ghost btn-lg" href={PROFILE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a className="btn btn-ghost btn-lg" href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a>
+            <a className="btn btn-ghost btn-lg" href={`tel:${PROFILE.mobile}`}>{PROFILE.mobile}</a>
           </div>
         </Reveal>
       </section>
