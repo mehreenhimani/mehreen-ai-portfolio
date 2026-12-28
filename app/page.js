@@ -1,0 +1,274 @@
+import { PROFILE, METRICS, PRODUCTS, CAPGEMINI_BULLETS, SKILLS, JOURNEY } from "../lib/products.js";
+import { Reveal, GlowCard } from "../components/fx.js";
+
+const MARQUEE = [
+  "0-to-1 AI products",
+  "Multi-agent orchestration",
+  "Agent harness",
+  "Evaluation harness",
+  "LLM-as-judge",
+  "RAG grounding",
+  "MCP tool-calling",
+  "Guardrails",
+  "Human-in-the-loop",
+  "Model routing",
+  "Observability",
+  "EU AI Act ready",
+];
+
+function ProductCard({ p, index }) {
+  return (
+    <Reveal delay={(index % 3) * 90} className={p.featured ? "card-wrap featured" : "card-wrap"}>
+      <GlowCard
+        className="card"
+        style={{ "--accent": p.accent, "--accent2": p.accent2 }}
+      >
+        <div className="card-top">
+          <span className="card-index">{String(index + 1).padStart(2, "0")}</span>
+          <span className="status-pill">
+            <span className="live-dot" /> {p.status}
+          </span>
+        </div>
+        <p className="card-kicker">{p.kicker}</p>
+        <h3>{p.name}</h3>
+        <p className="card-headline">{p.headline}</p>
+        <p className="card-body">{p.body}</p>
+        <ul className="proof">
+          {p.proof.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+        <div className="tags">
+          {p.tags.map((t) => (
+            <span key={t}>{t}</span>
+          ))}
+        </div>
+        <div className="card-links">
+          <a className="btn btn-primary" href={p.live} target="_blank" rel="noreferrer">
+            Open live product ↗
+          </a>
+          {p.github ? (
+            <a className="btn btn-ghost" href={p.github} target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+          ) : null}
+        </div>
+      </GlowCard>
+    </Reveal>
+  );
+}
+
+export default function Page() {
+  return (
+    <main>
+      {/* ---------- NAV ---------- */}
+      <header className="nav">
+        <a className="brand" href="#top">
+          <img src="/mehreen.jpg" alt="Mehreen Himani" width="34" height="34" />
+          <span>
+            Mehreen Himani
+            <small>Senior AI Product Manager</small>
+          </span>
+        </a>
+        <nav>
+          <a href="#products">Products</a>
+          <a href="#capgemini">Capgemini</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a className="btn btn-primary btn-sm" href={PROFILE.github} target="_blank" rel="noreferrer">
+          GitHub ↗
+        </a>
+      </header>
+
+      {/* ---------- HERO ---------- */}
+      <section className="hero" id="top">
+        <div className="aurora" aria-hidden="true">
+          <span className="orb orb-a" />
+          <span className="orb orb-b" />
+          <span className="orb orb-c" />
+          <span className="grid-overlay" />
+        </div>
+        <div className="hero-inner">
+          <p className="eyebrow hero-anim" style={{ animationDelay: "0ms" }}>
+            <span className="live-dot" /> Stuttgart, Germany · English C1 · Permanent residence
+          </p>
+          <h1 className="hero-anim" style={{ animationDelay: "90ms" }}>
+            I build AI products
+            <br />
+            <span className="grad">that prove themselves.</span>
+          </h1>
+          <p className="hero-sub hero-anim" style={{ animationDelay: "200ms" }}>
+            {PROFILE.tagline}
+          </p>
+          <p className="hero-summary hero-anim" style={{ animationDelay: "300ms" }}>
+            {PROFILE.summary}
+          </p>
+          <div className="hero-cta hero-anim" style={{ animationDelay: "400ms" }}>
+            <a className="btn btn-primary btn-lg" href="#products">
+              Explore 7 live products
+            </a>
+            <a className="btn btn-ghost btn-lg" href="#capgemini">
+              Capgemini impact
+            </a>
+          </div>
+          <div className="hero-chips hero-anim" style={{ animationDelay: "500ms" }}>
+            {["Agent harness", "Eval gates", "RAG grounding", "MCP tools", "Human approval"].map((c) => (
+              <span key={c}>{c}</span>
+            ))}
+          </div>
+        </div>
+        <div className="scroll-hint" aria-hidden="true">
+          <span />
+        </div>
+      </section>
+
+      {/* ---------- MARQUEE ---------- */}
+      <div className="marquee" aria-hidden="true">
+        <div className="marquee-track">
+          {[...MARQUEE, ...MARQUEE].map((m, i) => (
+            <span key={i}>
+              {m} <em>✦</em>
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* ---------- METRICS ---------- */}
+      <section className="metrics">
+        {METRICS.map((m, i) => (
+          <Reveal key={m.label} delay={i * 70} className="metric">
+            <strong>{m.value}</strong>
+            <span>{m.label}</span>
+          </Reveal>
+        ))}
+      </section>
+
+      {/* ---------- JOURNEY ---------- */}
+      <section className="section journey">
+        <Reveal>
+          <p className="eyebrow">One product universe</p>
+          <h2>Define. Prove. Answer. Act. Sell. Migrate. Practise.</h2>
+          <p className="section-sub">
+            Every product covers one stage of the AI product journey — built end to end, deployed
+            live, and labelled honestly: public betas are pre-revenue, test payments are test mode.
+          </p>
+        </Reveal>
+        <div className="journey-row">
+          {JOURNEY.map((j, i) => (
+            <Reveal key={j.step} delay={i * 70} className="journey-step">
+              <span className="journey-num">{i + 1}</span>
+              <strong>{j.step}</strong>
+              <em>{j.product}</em>
+              <p>{j.text}</p>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* ---------- PRODUCTS ---------- */}
+      <section className="section" id="products">
+        <Reveal>
+          <p className="eyebrow">Live products</p>
+          <h2>Open them. Click them. Judge them.</h2>
+          <p className="section-sub">
+            No slideware — every card links to a working product. Beta labels, mock components and
+            test-mode payments are stated on the products themselves.
+          </p>
+        </Reveal>
+        <div className="cards">
+          {PRODUCTS.map((p, i) => (
+            <ProductCard key={p.id} p={p} index={i} />
+          ))}
+        </div>
+      </section>
+
+      {/* ---------- CAPGEMINI ---------- */}
+      <section className="section capgemini" id="capgemini">
+        <Reveal>
+          <p className="eyebrow">Capgemini · Stuttgart · Apr 2023 – Present</p>
+          <h2>Regulated industries. Production agents. Measured impact.</h2>
+        </Reveal>
+        <div className="bullets">
+          {CAPGEMINI_BULLETS.map((b, i) => (
+            <Reveal key={b.title} delay={(i % 2) * 90} className="bullet">
+              <span className="bullet-num">{String(i + 1).padStart(2, "0")}</span>
+              <div>
+                <h3>{b.title}</h3>
+                <p>{b.text}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+        <Reveal className="history">
+          <p>
+            <strong>Before Capgemini:</strong> Standard Chartered Bank (credit-risk governance,
+            Basel III stress-testing, forecast cycle 5 days → 8 hours) · UBS · Credit Suisse ·
+            Wipro. Credit risk, AML/KYC, payments/fraud, post-trade settlement — Basel III/IV,
+            ECB, EU AI Act, DORA, GDPR.
+          </p>
+        </Reveal>
+      </section>
+
+      {/* ---------- SKILLS ---------- */}
+      <section className="section" id="skills">
+        <Reveal>
+          <p className="eyebrow">Capabilities</p>
+          <h2>The AI PM stack, end to end.</h2>
+        </Reveal>
+        <Reveal className="skill-cloud">
+          {SKILLS.map((s) => (
+            <span key={s}>{s}</span>
+          ))}
+        </Reveal>
+        <Reveal className="principles">
+          <div>
+            <h3>Evidence over claims</h3>
+            <p>Golden datasets, judge calibration and open-issues banners — scores show their rubric, estimates say “estimated”.</p>
+          </div>
+          <div>
+            <h3>Guardrails by design</h3>
+            <p>Human approval before money moves or messages send. Audit logs, refusal thresholds, injection defence.</p>
+          </div>
+          <div>
+            <h3>Cost-aware architecture</h3>
+            <p>Model routing — strong models where quality pays, cheap models everywhere else. Cents per generation, tracked.</p>
+          </div>
+        </Reveal>
+      </section>
+
+      {/* ---------- CONTACT ---------- */}
+      <section className="contact" id="contact">
+        <div className="aurora" aria-hidden="true">
+          <span className="orb orb-b" />
+          <span className="orb orb-c" />
+        </div>
+        <Reveal className="contact-inner">
+          <img className="contact-photo" src="/mehreen.jpg" alt="Mehreen Himani" width="84" height="84" />
+          <h2>
+            Let&apos;s build the next
+            <br />
+            <span className="grad">0-to-1 AI product.</span>
+          </h2>
+          <p>
+            Senior AI Product Manager · Stuttgart, Germany · Hybrid near Stuttgart or remote ·
+            English-speaking teams.
+          </p>
+          <div className="hero-cta">
+            <a className="btn btn-primary btn-lg" href={PROFILE.github} target="_blank" rel="noreferrer">
+              GitHub — mehreenhimani ↗
+            </a>
+            <a className="btn btn-ghost btn-lg" href="#products">
+              Revisit the products
+            </a>
+          </div>
+        </Reveal>
+      </section>
+
+      <footer>
+        <span>© 2026 Mehreen Himani · Stuttgart</span>
+        <span>Live public betas are pre-revenue · Stripe checkouts verified in test mode · Estimates labelled</span>
+      </footer>
+    </main>
+  );
+}
