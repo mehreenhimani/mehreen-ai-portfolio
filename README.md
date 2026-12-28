@@ -14,6 +14,7 @@ glow product cards, scroll reveals, metrics strip, regulated enterprise AI impac
 | ShopNest RAG AI (public beta) | https://shopnest-rag-ai.vercel.app |
 | ToolForge MCP Agent (public beta) | https://toolforge-mcp-agent.vercel.app |
 | S/4HANA Migration Test Copilot (public beta) | https://s4hana-migration-test-copilot.vercel.app |
+| Voice Browser Research Agent (public beta) | https://voice-browser-agent.vercel.app |
 | AI Interview Coach (public beta) | https://ai-interview-coach-sooty-omega.vercel.app |
 
 GitHub: https://github.com/mehreenhimani
