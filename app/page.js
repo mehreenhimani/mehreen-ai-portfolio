@@ -176,8 +176,7 @@ export default function Page() {
           <p className="eyebrow">Live products</p>
           <h2>Open them. Click them. Judge them.</h2>
           <p className="section-sub">
-            No slideware — every card links to a working product. Beta labels, mock components and
-            test-mode payments are stated on the products themselves.
+            No slideware — every card links to a working product. QA Sales Radar is my current-employer product; the other products here and in the archive below are my independent portfolio, built outside employer work. Beta labels, mock components and test-mode payments are stated on the products themselves.
           </p>
         </Reveal>
         <div className="cards">
@@ -255,9 +254,9 @@ export default function Page() {
       {/* ---------- FINTECH ARCHIVE ---------- */}
       <section className="section" id="fintech-archive">
         <Reveal>
-          <p className="eyebrow">Regulated fintech archive · Feb–Jun 2026</p>
+          <p className="eyebrow">Independent regulated fintech archive · Feb–Jun 2026</p>
           <h2>Banking agents, built for regulators.</h2>
-          <p className="section-sub">Earlier live demos and GitHub projects from my CV — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Pilot/simulation results are labelled as such. PayClear AI is GitHub-only (no live demo); PulseAI loads but its counters are currently empty (sample-data fix pending).</p>
+          <p className="section-sub">Seven independent portfolio products, built outside employer work — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Pilot/simulation results are labelled as such. PayClear AI is GitHub-only (no live demo); PulseAI loads but its counters are currently empty (sample-data fix pending).</p>
         </Reveal>
         <div className="cards archive-cards">
           {ARCHIVE_PRODUCTS.map((p,i)=>(<ProductCard key={p.id} p={p} index={i+9} />))}
