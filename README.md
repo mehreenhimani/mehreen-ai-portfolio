@@ -2,7 +2,10 @@
 
 Cinematic, dark-premium portfolio for **Mehreen Himani**, Senior AI Product Manager | Data & Digital Products, Stuttgart. English C1 · German B1 · Permanent residence, Germany · +49-152-1516-2753 · himanimehreen@gmail.com · https://linkedin.com/in/mehreenhimani
 Higgsfield-style hero (aurora gradients, film grain, huge serif type, marquee), animated
-glow product cards, scroll reveals, metrics strip, regulated enterprise AI impact, skills and contact.
+glow product cards, scroll reveals, metrics strip, architecture section (7-step flow +
+6 layers), impact-proof section (only proof already public on the product cards — no
+validation quotes, no new metrics), regulated enterprise AI impact, a Loom walkthrough
+placeholder (2-minute script structure, **not yet recorded — no video link**), skills and contact.
 
 ## Live products showcased (16 total: 9 latest live + 7 archive)
 
@@ -32,6 +35,9 @@ GitHub: https://github.com/mehreenhimani
 - QA Sales Radar: live link only, no login credentials anywhere.
 - Current employer is never named in public copy ("current employer" only).
 - VaultRAG is live in labelled extractive mock mode (no Anthropic key configured); demo identities, no real authentication claimed; leak tests 15/15.
+- Architecture copy keeps the mock / MCP-style labels from the cards; impact proof reuses
+  only figures already on the cards (tests enforce this); the Loom placeholder has no URL
+  until the real recording exists — add it to `LOOM_WALKTHROUGH` in `lib/products.js` then.
 
 ## Run locally
 
