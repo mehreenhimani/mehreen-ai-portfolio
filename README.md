@@ -1,10 +1,10 @@
 # Mehreen Himani — AI Product Manager Portfolio
 
-Cinematic, dark-premium portfolio for **Mehreen Himani**, Senior AI Product Manager, Stuttgart.
+Cinematic, dark-premium portfolio for **Mehreen Himani**, Senior AI Product Manager | Data & Digital Products, Stuttgart. English C1 · German B1 · Permanent residence, Germany · +49-152-1516-2753 · himanimehreen@gmail.com · https://linkedin.com/in/mehreenhimani
 Higgsfield-style hero (aurora gradients, film grain, huge serif type, marquee), animated
 glow product cards, scroll reveals, metrics strip, regulated enterprise AI impact, skills and contact.
 
-## Live products showcased
+## Live products showcased (16 total: 9 latest live + 7 archive)
 
 | Product | Live |
 |---|---|
@@ -15,7 +15,12 @@ glow product cards, scroll reveals, metrics strip, regulated enterprise AI impac
 | ToolForge MCP Agent (public beta) | https://toolforge-mcp-agent.vercel.app |
 | S/4HANA Migration Test Copilot (public beta) | https://s4hana-migration-test-copilot.vercel.app |
 | Voice Browser Research Agent (public beta) | https://voice-browser-agent.vercel.app |
+| VaultRAG — Enterprise Access-Control RAG (public beta, mock mode, no Anthropic key; leak tests 15/15) | https://vaultrag-enterprise-access.vercel.app |
 | AI Interview Coach (public beta) | https://ai-interview-coach-sooty-omega.vercel.app |
+
+Archive (Feb–Jun 2026): BankFlow AI, PayClear AI (**GitHub only, no live demo**), OnboardIQ,
+PayGuard AI, PulseAI (live demo, **counters currently empty** — sample-data fix pending),
+ComplianceIQ, RegCopilot. Links in `lib/products.js`.
 
 GitHub: https://github.com/mehreenhimani
 
@@ -25,6 +30,8 @@ GitHub: https://github.com/mehreenhimani
 - Stripe checkouts described as verified in **test mode** only.
 - Percentage impacts labelled **estimated**; mock components labelled mock.
 - QA Sales Radar: live link only, no login credentials anywhere.
+- Current employer is never named in public copy ("current employer" only).
+- VaultRAG is live in labelled extractive mock mode (no Anthropic key configured); demo identities, no real authentication claimed; leak tests 15/15.
 
 ## Run locally
 
