@@ -1,4 +1,4 @@
-import { PROFILE, METRICS, PRODUCTS, ARCHIVE_PRODUCTS, CATEGORIES, EMPLOYER_IMPACT_BULLETS, SKILLS, JOURNEY } from "../lib/products.js";
+import { PROFILE, METRICS, PRODUCTS, ARCHIVE_PRODUCTS, CATEGORIES, EMPLOYER_IMPACT_BULLETS, SKILLS, JOURNEY, ARCHITECTURE_FLOW, ARCHITECTURE_LAYERS, IMPACT_PROOF, LOOM_WALKTHROUGH } from "../lib/products.js";
 import { Reveal, GlowCard } from "../components/fx.js";
 
 const MARQUEE = [
@@ -71,9 +71,10 @@ export default function Page() {
         </a>
         <nav>
           <a href="#products">Latest</a>
-          <a href="#fintech-archive">Fintech archive</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#impact">Impact</a>
           <a href="#enterprise-impact">Enterprise impact</a>
-          <a href="#skills">Skills</a>
+          <a href="#walkthrough">Walkthrough</a>
           <a href="#contact">Contact</a>
         </nav>
         <a className="btn btn-primary btn-sm" href={PROFILE.github} target="_blank" rel="noreferrer">
@@ -195,6 +196,62 @@ export default function Page() {
         </div>
       </section>
 
+      {/* ---------- ARCHITECTURE ---------- */}
+      <section className="section architecture" id="architecture">
+        <Reveal>
+          <p className="eyebrow">How these products are built</p>
+          <h2>One architecture pattern, reused with intent.</h2>
+          <p className="section-sub">
+            The same spine runs through the live suite — guardrails before retrieval or tool
+            calls, model routing for cost, evaluation gates before release, and a human approving
+            anything irreversible. Not every product uses every layer; mock and test-mode
+            components are labelled where they exist.
+          </p>
+        </Reveal>
+        <div className="arch-flow" aria-label="Architecture flow">
+          {ARCHITECTURE_FLOW.map((f, i) => (
+            <Reveal key={f.step} delay={i * 60} className="arch-step">
+              <span className="journey-num">{i + 1}</span>
+              <strong>{f.step}</strong>
+              <p>{f.text}</p>
+              {i < ARCHITECTURE_FLOW.length - 1 ? <span className="arch-arrow" aria-hidden="true">→</span> : null}
+            </Reveal>
+          ))}
+        </div>
+        <div className="arch-layers">
+          {ARCHITECTURE_LAYERS.map((l, i) => (
+            <Reveal key={l.title} delay={(i % 2) * 90} className="arch-layer">
+              <h3>{l.title}</h3>
+              <p>{l.text}</p>
+              <span className="arch-products">{l.products}</span>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* ---------- IMPACT PROOF ---------- */}
+      <section className="section impact" id="impact">
+        <Reveal>
+          <p className="eyebrow">Impact, with receipts</p>
+          <h2>Proof you can click, not claims you must trust.</h2>
+          <p className="section-sub">
+            Everything below is already stated on the product cards above — no new numbers, no
+            testimonials, and no revenue or customer claims for the pre-revenue public betas.
+            Estimates say “estimated”; test payments say “test mode”.
+          </p>
+        </Reveal>
+        <div className="impact-grid">
+          {IMPACT_PROOF.map((item, i) => (
+            <Reveal key={item.title} delay={(i % 3) * 80} className="impact-card">
+              <strong>{item.value}</strong>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+              <span className="impact-source">Source: {item.source}</span>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
       {/* ---------- FINTECH ARCHIVE ---------- */}
       <section className="section" id="fintech-archive">
         <Reveal>
@@ -232,6 +289,39 @@ export default function Page() {
             ECB, EU AI Act, DORA, GDPR.
           </p>
         </Reveal>
+      </section>
+
+      {/* ---------- LOOM WALKTHROUGH (placeholder — not yet recorded) ---------- */}
+      <section className="section walkthrough" id="walkthrough">
+        <Reveal>
+          <p className="eyebrow">2-minute walkthrough · {LOOM_WALKTHROUGH.status}</p>
+          <h2>The guided tour is on its way.</h2>
+          <p className="section-sub">
+            A {LOOM_WALKTHROUGH.duration} Loom walkthrough is planned but not yet recorded, so
+            there is no video link here yet — this placeholder will be replaced by the real
+            recording. Until then, the script below shows exactly what it will cover, and every
+            product it mentions is already live above.
+          </p>
+        </Reveal>
+        <div className="loom-layout">
+          <Reveal className="loom-placeholder">
+            <span className="loom-play" aria-hidden="true">▶</span>
+            <strong>2-minute walkthrough — coming soon</strong>
+            <span>{LOOM_WALKTHROUGH.status}. No link yet, on purpose.</span>
+            <a className="btn btn-ghost" href="#products">Explore the live products instead ↑</a>
+          </Reveal>
+          <div className="loom-script">
+            {LOOM_WALKTHROUGH.script.map((s, i) => (
+              <Reveal key={s.time} delay={i * 70} className="loom-segment">
+                <span className="loom-time">{s.time}</span>
+                <div>
+                  <h3>{s.title}</h3>
+                  <p>{s.text}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* ---------- SKILLS ---------- */}
