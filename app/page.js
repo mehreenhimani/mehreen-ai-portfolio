@@ -1,4 +1,4 @@
-import { PROFILE, METRICS, PRODUCTS, ARCHIVE_PRODUCTS, CATEGORIES, EMPLOYER_IMPACT_BULLETS, SKILLS, JOURNEY, ARCHITECTURE_FLOW, ARCHITECTURE_LAYERS, IMPACT_PROOF, LOOM_WALKTHROUGH } from "../lib/products.js";
+import { PROFILE, METRICS, PRODUCTS, ARCHIVE_PRODUCTS, CATEGORIES, ENTERPRISE_IMPACT_BULLETS, SKILLS, JOURNEY, ARCHITECTURE_FLOW, ARCHITECTURE_LAYERS, IMPACT_PROOF, LOOM_WALKTHROUGH } from "../lib/products.js";
 import { Reveal, GlowCard } from "../components/fx.js";
 
 const MARQUEE = [
@@ -155,8 +155,7 @@ export default function Page() {
           <p className="eyebrow">One product universe</p>
           <h2>Define. Prove. Answer. Act. Sell. Migrate. Research. Secure. Practise.</h2>
           <p className="section-sub">
-            The nine latest products cover one stage each of the AI product journey — QA Sales
-            Radar with my current employer, plus eight independent live public betas, labelled
+            The latest products cover the AI product journey — QA Sales Radar plus nine independent live public betas, labelled
             honestly: betas are pre-revenue and test payments are test mode only.
           </p>
         </Reveal>
@@ -178,7 +177,7 @@ export default function Page() {
           <p className="eyebrow">Live products</p>
           <h2>Open them. Click them. Judge them.</h2>
           <p className="section-sub">
-            No slideware — all nine latest cards link to a live product. QA Sales Radar is my current-employer product; the other eight here, and all seven in the archive below, are my independent portfolio, built outside employer work. Beta, mock/sample and test-mode labels are stated on the cards and products themselves.
+            No slideware — all ten latest cards link to a live product. The nine independent products here, and all seven in the archive below, form my independent portfolio. Beta, mock/sample and test-mode labels are stated on the cards and products themselves.
           </p>
         </Reveal>
         <div className="cards">
@@ -258,7 +257,7 @@ export default function Page() {
         <Reveal>
           <p className="eyebrow">Independent regulated fintech archive · Feb–Jun 2026</p>
           <h2>Banking agents, built for regulators.</h2>
-          <p className="section-sub">Seven independent portfolio products, built outside employer work — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Pilot/simulation results are labelled as such. PayClear AI is GitHub-only (no live demo); PulseAI loads but its counters are currently empty (sample-data fix pending).</p>
+          <p className="section-sub">Seven independent portfolio products — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Pilot/simulation results are labelled as such. PayClear AI is GitHub-only (no live demo); PulseAI loads but its counters are currently empty (sample-data fix pending).</p>
         </Reveal>
         <div className="cards archive-cards">
           {ARCHIVE_PRODUCTS.map((p,i)=>(<ProductCard key={p.id} p={p} index={i+9} />))}
@@ -268,12 +267,12 @@ export default function Page() {
       {/* ---------- ENTERPRISE IMPACT ---------- */}
       <section className="section enterprise-impact" id="enterprise-impact">
         <Reveal>
-          <p className="eyebrow">Enterprise impact · Current employer (Apr 2023 – Present) + earlier regulated roles</p>
+          <p className="eyebrow">Enterprise impact · Regulated industries</p>
           <h2>Regulated industries. Live agents. Impact, with estimates labelled.</h2>
-          <p className="section-sub">Employer work below — separate from the 16 independent portfolio products above. Percentage savings here are estimates, not measured results.</p>
+          <p className="section-sub">Selected enterprise delivery experience. Percentage savings here are estimates, not measured results.</p>
         </Reveal>
         <div className="bullets">
-          {EMPLOYER_IMPACT_BULLETS.map((b, i) => (
+          {ENTERPRISE_IMPACT_BULLETS.map((b, i) => (
             <Reveal key={b.title} delay={(i % 2) * 90} className="bullet">
               <span className="bullet-num">{String(i + 1).padStart(2, "0")}</span>
               <div>
@@ -382,7 +381,7 @@ export default function Page() {
 
       <footer>
         <span>© 2026 Mehreen Himani · Stuttgart</span>
-        <span>1 current-employer product + 16 independent · Live public betas are pre-revenue · Stripe test mode only · Mock/sample/pilot/simulation/estimated labels kept</span>
+        <span>17 AI products · Live public betas are pre-revenue · Stripe test mode only · Mock/sample/pilot/simulation/estimated labels kept</span>
       </footer>
     </main>
   );
