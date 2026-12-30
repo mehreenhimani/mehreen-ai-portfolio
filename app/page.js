@@ -8,13 +8,13 @@ const MARQUEE = [
   "Evaluation harness",
   "LLM-as-judge",
   "RAG grounding",
-  "MCP tool-calling",
+  "MCP-style tool-calling",
   "Voice browser agent",
   "Guardrails",
   "Human-in-the-loop",
   "Model routing",
   "Observability",
-  "EU AI Act ready",
+  "EU AI Act / GDPR controls",
 ];
 
 function ProductCard({ p, index }) {
@@ -71,6 +71,7 @@ export default function Page() {
         </a>
         <nav>
           <a href="#products">Latest</a>
+          <a href="#fintech-archive">Archive</a>
           <a href="#architecture">Architecture</a>
           <a href="#impact">Impact</a>
           <a href="#enterprise-impact">Enterprise impact</a>
@@ -107,14 +108,14 @@ export default function Page() {
           </p>
           <div className="hero-cta hero-anim" style={{ animationDelay: "400ms" }}>
             <a className="btn btn-primary btn-lg" href="#products">
-              Explore 16 AI products
+              Explore 17 AI products
             </a>
             <a className="btn btn-ghost btn-lg" href="#enterprise-impact">
               Enterprise impact
             </a>
           </div>
           <div className="hero-chips hero-anim" style={{ animationDelay: "500ms" }}>
-            {["Agent harness", "Eval gates", "RAG grounding", "MCP tools", "Voice browser agent", "Access-control RAG", "Human approval"].map((c) => (
+            {["Agent harness", "Eval gates", "RAG grounding", "MCP-style tools", "Voice browser agent", "Access-control RAG", "Human approval"].map((c) => (
               <span key={c}>{c}</span>
             ))}
           </div>
@@ -154,8 +155,9 @@ export default function Page() {
           <p className="eyebrow">One product universe</p>
           <h2>Define. Prove. Answer. Act. Sell. Migrate. Research. Secure. Practise.</h2>
           <p className="section-sub">
-            Every product covers one stage of the AI product journey — built end to end, deployed
-            live, and labelled honestly: public betas are pre-revenue, test payments are test mode.
+            The nine latest products cover one stage each of the AI product journey — QA Sales
+            Radar with my current employer, plus eight independent live public betas, labelled
+            honestly: betas are pre-revenue and test payments are test mode only.
           </p>
         </Reveal>
         <div className="journey-row">
@@ -176,7 +178,7 @@ export default function Page() {
           <p className="eyebrow">Live products</p>
           <h2>Open them. Click them. Judge them.</h2>
           <p className="section-sub">
-            No slideware — every card links to a working product. QA Sales Radar is my current-employer product; the other products here and in the archive below are my independent portfolio, built outside employer work. Beta labels, mock components and test-mode payments are stated on the products themselves.
+            No slideware — all nine latest cards link to a live product. QA Sales Radar is my current-employer product; the other eight here, and all seven in the archive below, are my independent portfolio, built outside employer work. Beta, mock/sample and test-mode labels are stated on the cards and products themselves.
           </p>
         </Reveal>
         <div className="cards">
@@ -189,7 +191,7 @@ export default function Page() {
 
       {/* ---------- CATEGORIES ---------- */}
       <section className="section categories">
-        <Reveal><p className="eyebrow">Browse by capability</p><h2>Sixteen products. Four obsessions.</h2></Reveal>
+        <Reveal><p className="eyebrow">Browse by capability</p><h2>Seventeen products. Four obsessions.</h2></Reveal>
         <div className="category-grid">
           {CATEGORIES.map((c,i)=>(<Reveal key={c.id} delay={i*80} className="category"><span>{c.icon}</span><h3>{c.name}</h3><p>{c.text}</p></Reveal>))}
         </div>
@@ -266,8 +268,9 @@ export default function Page() {
       {/* ---------- ENTERPRISE IMPACT ---------- */}
       <section className="section enterprise-impact" id="enterprise-impact">
         <Reveal>
-          <p className="eyebrow">Current employer · Regulated enterprise AI · Stuttgart · Apr 2023 – Present</p>
-          <h2>Regulated industries. Production agents. Measured impact.</h2>
+          <p className="eyebrow">Enterprise impact · Current employer (Apr 2023 – Present) + earlier regulated roles</p>
+          <h2>Regulated industries. Live agents. Impact, with estimates labelled.</h2>
+          <p className="section-sub">Employer work below — separate from the 16 independent portfolio products above. Percentage savings here are estimates, not measured results.</p>
         </Reveal>
         <div className="bullets">
           {EMPLOYER_IMPACT_BULLETS.map((b, i) => (
@@ -345,7 +348,7 @@ export default function Page() {
           </div>
           <div>
             <h3>Cost-aware architecture</h3>
-            <p>Model routing — strong models where quality pays, cheap models everywhere else. Cents per generation, tracked.</p>
+            <p>Model routing — strong models where quality pays, cheap models everywhere else. Cost per run estimated and checked (about $0.22 per PRD in PRDForge AI).</p>
           </div>
         </Reveal>
       </section>
@@ -379,7 +382,7 @@ export default function Page() {
 
       <footer>
         <span>© 2026 Mehreen Himani · Stuttgart</span>
-        <span>Live public betas are pre-revenue · Stripe checkouts verified in test mode · Estimates labelled</span>
+        <span>1 current-employer product + 16 independent · Live public betas are pre-revenue · Stripe test mode only · Mock/sample/pilot/simulation/estimated labels kept</span>
       </footer>
     </main>
   );

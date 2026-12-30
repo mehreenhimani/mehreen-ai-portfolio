@@ -3,7 +3,7 @@ import "./globals.css";
 export const metadata = {
   title: "Mehreen Himani — Senior AI Product Manager | Data & Digital Products",
   description:
-    "0-to-1 AI products with agent harnesses, evaluation gates and human-in-the-loop guardrails. Sixteen AI products — 9 latest live plus regulated fintech archive: QA Sales Radar, PRDForge AI, EvalForge AI, ShopNest RAG AI, ToolForge MCP Agent, S/4HANA Migration Test Copilot, Voice Browser Research Agent, VaultRAG access-control RAG (live, mock mode, leak tests 15/15), AI Interview Coach.",
+    "Senior AI Product Manager in Stuttgart. Seventeen AI products: QA Sales Radar with her current employer, plus 16 independent products built outside employer work — 9 latest live public betas (pre-revenue; Stripe test mode only; mock/sample components labelled) and a 7-product regulated-fintech archive (6 live demos, 1 GitHub-only). Agent harnesses, evaluation gates, RAG grounding, MCP-style tool-calling and human-in-the-loop guardrails.",
 };
 
 export default function RootLayout({ children }) {
