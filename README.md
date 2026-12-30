@@ -7,11 +7,13 @@ glow product cards, scroll reveals, metrics strip, architecture section (7-step 
 validation quotes, no new metrics), regulated enterprise AI impact, a Loom walkthrough
 placeholder (2-minute script structure, **not yet recorded — no video link**), skills and contact.
 
-## Live products showcased (16 total: 9 latest live + 7 archive)
+## Products showcased (17 total: 1 current-employer + 16 independent)
+
+Latest ten are live: QA Sales Radar (current employer) + 9 independent public betas (pre-revenue). Archive is 7 independent products (6 live demos, 1 GitHub-only).
 
 | Product | Live |
 |---|---|
-| QA Sales Radar (current employer, end-to-end PM) | https://radarsales.netlify.app |
+| QA Sales Radar (**current employer**, end-to-end PM, team ~9) | https://radarsales.netlify.app |
 | PRDForge AI (0-to-1 B2B SaaS, public beta) | https://prdforge-ai-gamma.vercel.app |
 | EvalForge AI (LLM evaluation, public beta) | https://evalforge-ai-xi.vercel.app |
 | ShopNest RAG AI (public beta) | https://shopnest-rag-ai.vercel.app |
@@ -20,8 +22,9 @@ placeholder (2-minute script structure, **not yet recorded — no video link**),
 | Voice Browser Research Agent (public beta) | https://voice-browser-agent.vercel.app |
 | VaultRAG — Enterprise Access-Control RAG (public beta, mock mode, no Anthropic key; leak tests 15/15) | https://vaultrag-enterprise-access.vercel.app |
 | AI Interview Coach (public beta) | https://ai-interview-coach-sooty-omega.vercel.app |
+| Marketplace Connector Hub AI (public beta, simulated channels labelled — no real marketplace API) | https://marketplace-connector-hub-ai.vercel.app |
 
-Archive (Feb–Jun 2026): BankFlow AI, PayClear AI (**GitHub only, no live demo**), OnboardIQ,
+Independent archive (Feb–Jun 2026, outside employer work): BankFlow AI, PayClear AI (**GitHub only, no live demo**), OnboardIQ,
 PayGuard AI, PulseAI (live demo, **counters currently empty** — sample-data fix pending),
 ComplianceIQ, RegCopilot. Links in `lib/products.js`.
 
@@ -31,9 +34,9 @@ GitHub: https://github.com/mehreenhimani
 
 - No invented users, revenue or paying customers; public betas labelled pre-revenue.
 - Stripe checkouts described as verified in **test mode** only.
-- Percentage impacts labelled **estimated**; mock components labelled mock.
+- Percentage impacts labelled **estimated** (not measured); mock/sample/pilot/simulation results labelled as such. PulseAI carries no impact claim while its counters are empty.
 - QA Sales Radar: live link only, no login credentials anywhere.
-- Current employer is never named in public copy ("current employer" only).
+- Current employer is never named in public copy ("current employer" only); the other 16 products are labelled independent on their cards. No unconfirmed savings figure and no claim that the 7-product archive was employer delivery — it is independent.
 - VaultRAG is live in labelled extractive mock mode (no Anthropic key configured); demo identities, no real authentication claimed; leak tests 15/15.
 - Architecture copy keeps the mock / MCP-style labels from the cards; impact proof reuses
   only figures already on the cards (tests enforce this); the Loom placeholder has no URL
