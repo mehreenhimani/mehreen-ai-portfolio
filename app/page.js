@@ -153,7 +153,7 @@ export default function Page() {
       <section className="section journey">
         <Reveal>
           <p className="eyebrow">One product universe</p>
-          <h2>Define. Prove. Answer. Act. Sell. Migrate. Research. Secure. Practise.</h2>
+          <h2>Define. Prove. Answer. Act. Sell. Migrate. Research. Secure. Connect. Practise.</h2>
           <p className="section-sub">
             The latest products cover the AI product journey — QA Sales Radar plus nine independent live public betas, labelled
             honestly: betas are pre-revenue and test payments are test mode only.
@@ -257,10 +257,10 @@ export default function Page() {
         <Reveal>
           <p className="eyebrow">Independent regulated fintech archive · Feb–Jun 2026</p>
           <h2>Banking agents, built for regulators.</h2>
-          <p className="section-sub">Seven independent portfolio products — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Pilot/simulation results are labelled as such. PayClear AI is GitHub-only (no live demo); PulseAI loads but its counters are currently empty (sample-data fix pending).</p>
+          <p className="section-sub">Seven independent portfolio products — agentic banking, payment integrity, KYC, fraud, AML triage and regulatory RAG. Synthetic demo data; pilot/simulation/sample results are labelled as such. PayClear AI is GitHub-only (no live demo); PulseAI loads but its counters are currently empty (sample-data fix pending).</p>
         </Reveal>
         <div className="cards archive-cards">
-          {ARCHIVE_PRODUCTS.map((p,i)=>(<ProductCard key={p.id} p={p} index={i+9} />))}
+          {ARCHIVE_PRODUCTS.map((p,i)=>(<ProductCard key={p.id} p={p} index={i+10} />))}
         </div>
       </section>
 
